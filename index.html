@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>G1059 – Chameleon Hypsometer</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="shell">
+    <header class="topbar">
+      <div class="brand"><span class="brand-mark">✦</span><div><b>G1059</b><small>CHAMELEON HYPSOMETER</small></div></div>
+      <div class="top-actions"><span class="pill">RESOURCE MANAGEMENT</span><button id="soundBtn" class="icon-btn" aria-label="Toggle sound">♫ Sound: On</button></div>
+    </header>
+
+    <section class="game-card">
+      <div class="game-heading">
+        <div><div class="eyebrow">CHROMATIC JUNGLE • FIELD STUDY</div><h1 id="levelTitle">The Quiet Canopy</h1><p id="levelSubtitle">Level 1 · Learn to tune the pigment nodes.</p></div>
+        <div class="level-badge" id="levelBadge">01 <small>/ 02</small></div>
+      </div>
+
+      <div class="stats">
+        <div class="stat"><span>BOIL RESERVE</span><b id="heatText">6 / 6</b><div class="meter"><i id="heatBar"></i></div></div>
+        <div class="stat"><span>PREDATOR ALERT</span><b id="alertText">0%</b><div class="meter alert"><i id="alertBar"></i></div></div>
+        <div class="stat"><span>TIME</span><b id="timeText">90s</b><small>Survive the canopy</small></div>
+        <div class="stat"><span>MEASURED</span><b id="measureText">0 / 4</b><small>Elevation steps</small></div>
+      </div>
+
+      <div class="canvas-wrap">
+        <canvas id="gameCanvas" width="960" height="540" aria-label="Chameleon Hypsometer game field"></canvas>
+        <div class="canvas-hint" id="canvasHint">Select a glowing node, then tune its pigment and height.</div>
+        <div class="overlay" id="overlay">
+          <div class="overlay-panel">
+            <div class="overlay-icon" id="overlayIcon">🦎</div>
+            <div class="eyebrow" id="overlayEyebrow">FIELD MANUAL • LEVEL 1</div>
+            <h2 id="overlayTitle">Welcome to the Canopy</h2>
+            <p id="overlayText">Tune the vine nodes to match the elevation reading. Keep each rail's pigments unique and watch the predator eyes.</p>
+            <div class="instructions">
+              <span><kbd>Click</kbd> select node</span><span><kbd>Space</kbd> shift pigment</span>
+              <span><kbd>↑</kbd><kbd>↓</kbd> change height</span><span><kbd>R</kbd> restart</span>
+            </div>
+            <button id="mainBtn" class="primary-btn">Start Level 1 <span>→</span></button>
+          </div>
+        </div>
+      </div>
+
+      <footer class="game-footer">
+        <div class="legend"><span><i class="dot cyan"></i> Cyan</span><span><i class="dot amber"></i> Amber</span><span><i class="dot violet"></i> Violet</span><span><i class="dot lime"></i> Lime</span></div>
+        <div class="objective" id="objectiveText">TARGET: 4 ELEVATION STEPS • RAIL A</div>
+        <button id="restartBtn" class="small-btn">↻ Restart</button>
+      </footer>
+    </section>
+    <p class="footnote">A tiny field instrument for measuring the living jungle. Keep your pigments distinct. Keep your eyes open.</p>
+  </main>
+  <script src="game.js"></script>
+</body>
+</html>
